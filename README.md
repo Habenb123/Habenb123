@@ -1,5 +1,23 @@
-# 💫 About Me:
-Hi, I'm Haben👋<br><br>🎓 Computer Science Student<br>📊 Aspiring Data Scientist<br>🤖 AI & Machine Learning Enthusiast<br>💻 Passionate about Data Analytics, AI, and Full-Stack Development<br><br>Currently learning MLOps, Django, Power BI, and Azure Databricks while building projects that solve real-world problems.<br><br>🔭 Working on Data Science and AI projects<br>🌱 Learning MLOps, Django, Azure Databricks, and Power BI<br>📈 Interested in Machine Learning, Data Engineering, and Analytics<br>⚡ I enjoy turning raw data into meaningful insights through dashboards and ML models.
+# 💫 About Me
+
+Hi, I'm Haben 👋
+
+🎓 B.Tech Computer Science Student (Data Science & Data Engineering)  
+📊 Aspiring Data Scientist  
+🤖 Interested in Machine Learning, Deep Learning & AI  
+💻 Python | SQL | Data Analytics | Machine Learning
+
+I enjoy exploring data, building predictive models, and developing AI-powered applications to solve real-world problems.
+
+🔭 Building projects in Data Science, Machine Learning, and AI  
+🌱 Exploring MLOps, Power BI, Django, and Azure Databricks  
+📈 Interested in Predictive Analytics, NLP, Computer Vision, and Data Engineering  
+⚡ Passionate about turning raw data into meaningful insights and intelligent solutions.
+
+### 🚀 Featured Projects
+- **Road Risk Intelligence** – Road accident severity prediction using XGBoost and SHAP.
+- **Sentinel** – Content classification using NLP and MobileNetV2.
+- **Risk-Bunny** – UPI transaction analytics with DuckDB and an AI-powered SQL copilot.
 
 
 ## 🌐 Socials:
